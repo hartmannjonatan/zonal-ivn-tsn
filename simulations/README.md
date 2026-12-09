@@ -2,6 +2,16 @@
 
 `zonal/` contains the OMNeT++ model and generated traffic configuration. `campaigns/p1-v2-official-2026-10/` contains the official C0–C3 runner and calibration record; `campaigns/p1-v2-official-2026-10/c4_official/` contains the frozen C4 treatment and its separate ledger. Historical and exploratory outputs remain outside official aggregates.
 
+## Current campaign snapshot
+
+At the read-only check on 2026-12-09, the local checkout had C0 complete (240/240), calibrated-CBS C3 complete (180/180), and the separate C4 matrix complete (180/180). The C1/C2 shard from the second machine was not yet merged into this checkout. C4's completion is not an official validation flag; L3 was excluded by the frozen service-admissibility screen. Check the local state before resuming or merging:
+
+```bash
+python3 simulations/campaigns/p1-v2-official-2026-10/campaign_status.py
+```
+
+Exploratory jitter work and read-only variability analyses are indexed in [`pilot/README.md`](pilot/README.md) and the analysis subdirectories. Their outputs are not official campaign results.
+
 The final matrix is split across two machines to avoid copying the large C0 baseline:
 
 - **Machine A (the checkout with the completed C0 results):** run C3 and then C4. It retains C0, C3, and C4 and is the final merge host.

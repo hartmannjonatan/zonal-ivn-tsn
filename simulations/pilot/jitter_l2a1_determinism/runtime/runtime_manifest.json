@@ -1,0 +1,58 @@
+{
+  "base_plugin_source_sha256": {
+    "simulations/c4_official/plugin/ClockPrecisionProbe.cc": "6f91e3632f2a87e40b56aa0c37663195695fec82a00560d5791ba3e9dc3c1f8f",
+    "simulations/c4_official/plugin/RealClockTraceProbe.cc": "ef3cfbc455f09fd0f7494fb55d1a69788d848a7ee3445f6b0751e5f8587a57bb"
+  },
+  "base_source_sha256": {
+    "src/applications/CatalogUdpApp.cc": "8c570c8991f669d0fb7c478323289863b2174eaa7d78d8bd8d994d2ddd0532c8",
+    "src/applications/CatalogUdpApp.h": "7b96e045bfd4159d308c5019266733bef489023035beae10fced2db323060a66",
+    "src/applications/CatalogUdpApp.ned": "2911b5d7d3b0d403a91e76908e6ea29f418a597a8d48190d2cdcc9f0296edd4b"
+  },
+  "canonical_ned_root": "simulations/pilot/jitter_ipdv_screen/runtime/src",
+  "external_ned_source_sha256": {
+    "simulations/pilot/jitter_ipdv_screen/runtime/src/applications/CatalogUdpApp.ned": "fc181bfb28ad36cb87fd3749f2e53b612704b603d7a9ba8a0b30429f0f8d0098"
+  },
+  "inet_root": "/home/jonatan/omnetpp/samples/inet-4.7.0",
+  "instrumentation": "Receiver emits sequence and one-way latency in the same simulation event; only copied source is patched.",
+  "instrumented_source_sha256": {
+    "runtime/src/applications/CatalogUdpApp.cc": "71e6bde6e912818ebf54490a40e437ebac0dc58fb481519073ed228ac1bdd9af",
+    "runtime/src/applications/CatalogUdpApp.h": "bb58f800dface08f29ea07bec359e3f0b1898acca93449a293855a145b08a8af"
+  },
+  "isolated_binary": "runtime/src/zonal-ivn-tsn",
+  "isolated_binary_sha256": "840e76ac6e797bb39018b591a1e3e68e51eda822cd746c1eeb98d7a3acc2ff2f",
+  "isolated_plugin": "runtime/c4_plugin/libc4realclockprobe.so",
+  "isolated_plugin_sha256": "20f3fe95c0f7d9b92151be2e4d6ae7958370d55dcbafda6c45ddfaed3f047c10",
+  "isolated_runtime_source_sha256": {
+    "runtime/c4_plugin/ClockPrecisionProbe.cc": "c6f079ed9f9911ecf98709d4ba6be8c42003b837403a9fb93f885247119b60c7",
+    "runtime/c4_plugin/Makefile": "63149f238b51c570affe4fa5a868e31d5158c5f2e352d698234db3336f6732e6",
+    "runtime/c4_plugin/RealClockTraceProbe.cc": "5f127fe3a6d46c338ff939895400ff35cacec05c85b07996c55d88c352336baa",
+    "runtime/src/Makefile": "501212fc8cd2defe6c644a72b49d71db6867a8898139fc8bd085b20e3c8fcfab",
+    "runtime/src/common/TrafficAudit.cc": "bc81cb57b9c8239ba0e2608f18d8e81a0c7c146f696b80f319540ddfbdfbc3fc"
+  },
+  "original_isolated_binary_sha256": "8cd977d96fa621499a965ad4914350710a53c136502afe0e66dc9a690200fde6",
+  "original_isolated_plugin_sha256": "a97626a22a91c5eae408d2d816c94d311dae5c5f8577eca09e8bd709acf93b3b",
+  "runtime_compatibility_fix": {
+    "build": "Sequential make -j1 in the pilot-local runtime/src and runtime/c4_plugin directories; original jitter_ipdv_screen runtime was not modified.",
+    "change": "Replaced relative-path getModuleByPath() with findModuleByPath() in the isolated TrafficAudit and clock probes.",
+    "clock_probe_lookup": {
+      "change": "Initialize the passive clock probe at INITSTAGE_LAST; resolve known clocks from its parent network by explicit submodule traversal (HPC.clock, CSW.clock, Z1/Z2/Z3.ZSW.clock), with distinct missing-path and module-type diagnostics.",
+      "plugin_sha256": "20f3fe95c0f7d9b92151be2e4d6ae7958370d55dcbafda6c45ddfaed3f047c10",
+      "scope": "Passive audit instrumentation only; no model, clock, gPTP, workload, or event scheduling parameters changed.",
+      "verified_source_sha256": "c6f079ed9f9911ecf98709d4ba6be8c42003b837403a9fb93f885247119b60c7"
+    },
+    "measurement_or_model_parameters_changed": false,
+    "ned_policy": "Use canonical NED definitions from the preserved source runtime; pilot-local build copy contains C++ sources only to avoid duplicate package discovery.",
+    "omnetpp": "6.4.0"
+  },
+  "selected_flow_ids": [
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "source_runtime_manifest": "simulations/pilot/jitter_ipdv_screen/runtime_manifest.json",
+  "source_runtime_manifest_sha256": "e9d9b7ca7b1a7c731b3b6ed3915074e699898e6ebbf87c542d1566783ae209f5"
+}

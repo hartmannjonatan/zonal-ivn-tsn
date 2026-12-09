@@ -1,0 +1,559 @@
+{
+  "cutoff": "2026-12-09 09:13:00 -03:00",
+  "snapshot_id": "c4-d3-fee029e1ee116b48",
+  "article_treatment_coverage": {
+    "C0": {
+      "runs": 240,
+      "viable": 210
+    },
+    "C1": {
+      "runs": 240,
+      "viable": 240
+    },
+    "C2": {
+      "runs": 180,
+      "viable": 59
+    },
+    "C3": {
+      "runs": 180,
+      "viable": 180
+    }
+  },
+  "C4": {
+    "runs": 180,
+    "viable": 180,
+    "by_cell": {
+      "L0/A0": 30,
+      "L0/A1": 30,
+      "L1/A0": 30,
+      "L1/A1": 30,
+      "L2/A0": 30,
+      "L2/A1": 30
+    },
+    "reported_drops": 0,
+    "queue_overflow_drops": 0,
+    "pending_at_end": 0,
+    "application_viable": 180,
+    "stability_viable": 180,
+    "sampled_sync_viable": 180,
+    "continuous_sync_not_verified": 180,
+    "critical_flow_extrema": {
+      "F01": {
+        "runs": 180,
+        "max_packet_p99_us": 62.806718,
+        "max_packet_observed_us": 64.81217199999999,
+        "max_image_p99_us": null,
+        "max_image_observed_us": null,
+        "offered_packets": 72000000,
+        "received_packets": 72000000,
+        "offered_images": 0,
+        "completed_images": 0
+      },
+      "F02": {
+        "runs": 180,
+        "max_packet_p99_us": 6226.609112,
+        "max_packet_observed_us": 6342.074011,
+        "max_image_p99_us": 6329.82019,
+        "max_image_observed_us": 6342.074011,
+        "offered_packets": 13498200,
+        "received_packets": 13498200,
+        "offered_images": 449940,
+        "completed_images": 449940
+      },
+      "F03": {
+        "runs": 180,
+        "max_packet_p99_us": 6276.4688479999995,
+        "max_packet_observed_us": 6342.074089,
+        "max_image_p99_us": 6342.065911000001,
+        "max_image_observed_us": 6342.074089,
+        "offered_packets": 13500000,
+        "received_packets": 13500000,
+        "offered_images": 450000,
+        "completed_images": 450000
+      },
+      "F04": {
+        "runs": 180,
+        "max_packet_p99_us": 6329.805987,
+        "max_packet_observed_us": 6342.833257,
+        "max_image_p99_us": 6342.072601,
+        "max_image_observed_us": 6342.833257,
+        "offered_packets": 13500000,
+        "received_packets": 13500000,
+        "offered_images": 450000,
+        "completed_images": 450000
+      },
+      "F05": {
+        "runs": 180,
+        "max_packet_p99_us": 6383.129003,
+        "max_packet_observed_us": 6385.832778,
+        "max_image_p99_us": 6383.157437,
+        "max_image_observed_us": 6385.832778,
+        "offered_packets": 13498200,
+        "received_packets": 13498200,
+        "offered_images": 449940,
+        "completed_images": 449940
+      },
+      "F06": {
+        "runs": 180,
+        "max_packet_p99_us": 58.960806,
+        "max_packet_observed_us": 70.947668,
+        "max_image_p99_us": null,
+        "max_image_observed_us": null,
+        "offered_packets": 7200000,
+        "received_packets": 7200000,
+        "offered_images": 0,
+        "completed_images": 0
+      },
+      "F07": {
+        "runs": 180,
+        "max_packet_p99_us": 65.49556100000001,
+        "max_packet_observed_us": 66.212773,
+        "max_image_p99_us": null,
+        "max_image_observed_us": null,
+        "offered_packets": 7200000,
+        "received_packets": 7200000,
+        "offered_images": 0,
+        "completed_images": 0
+      },
+      "F08": {
+        "runs": 180,
+        "max_packet_p99_us": 77.40783300000001,
+        "max_packet_observed_us": 78.460831,
+        "max_image_p99_us": null,
+        "max_image_observed_us": null,
+        "offered_packets": 54000000,
+        "received_packets": 54000000,
+        "offered_images": 0,
+        "completed_images": 0
+      },
+      "F09": {
+        "runs": 180,
+        "max_packet_p99_us": 77.40428,
+        "max_packet_observed_us": 78.404472,
+        "max_image_p99_us": null,
+        "max_image_observed_us": null,
+        "offered_packets": 54000000,
+        "received_packets": 54000000,
+        "offered_images": 0,
+        "completed_images": 0
+      },
+      "F10": {
+        "runs": 180,
+        "max_packet_p99_us": 77.416033,
+        "max_packet_observed_us": 78.263042,
+        "max_image_p99_us": null,
+        "max_image_observed_us": null,
+        "offered_packets": 54000000,
+        "received_packets": 54000000,
+        "offered_images": 0,
+        "completed_images": 0
+      }
+    }
+  },
+  "critical_group_max_of_flow_statistics_summarized_across_runs": {
+    "radars": {
+      "C0": {
+        "packet_p99_us": {
+          "n_runs": 240,
+          "median_run_max": 35.804,
+          "q1": 30.075999999999997,
+          "q3": 41.532000000000004
+        },
+        "packet_max_us": {
+          "n_runs": 240,
+          "median_run_max": 37.696,
+          "q1": 30.491999999999997,
+          "q3": 42.204
+        },
+        "packet_latency_stddev_us": {
+          "n_runs": 240,
+          "median_run_max": 5.7119294893563515,
+          "q1": 5.101900926913398,
+          "q3": 6.366393301624948
+        },
+        "packet_upper_tail_iqr_us": {
+          "n_runs": 240,
+          "median_run_max": 0.0,
+          "q1": 0.0,
+          "q3": 0.0
+        }
+      },
+      "C1": {
+        "packet_p99_us": {
+          "n_runs": 240,
+          "median_run_max": 29.404,
+          "q1": 29.373996249999998,
+          "q3": 29.404
+        },
+        "packet_max_us": {
+          "n_runs": 240,
+          "median_run_max": 42.204,
+          "q1": 30.075999999999997,
+          "q3": 42.204
+        },
+        "packet_latency_stddev_us": {
+          "n_runs": 240,
+          "median_run_max": 5.094457867682248,
+          "q1": 4.209267416229356,
+          "q3": 5.586281367234675
+        },
+        "packet_upper_tail_iqr_us": {
+          "n_runs": 240,
+          "median_run_max": 0.671999999999997,
+          "q1": 0.11999500000000296,
+          "q3": 1.3486645000000035
+        }
+      },
+      "C2": {
+        "packet_p99_us": {
+          "n_runs": 180,
+          "median_run_max": 125.825098,
+          "q1": 65.49271900000001,
+          "q3": 219.164125
+        },
+        "packet_max_us": {
+          "n_runs": 180,
+          "median_run_max": 132.538789,
+          "q1": 70.49550875,
+          "q3": 229.61622475000001
+        },
+        "packet_latency_stddev_us": {
+          "n_runs": 180,
+          "median_run_max": 31.5755827115882,
+          "q1": 16.109802730059528,
+          "q3": 59.50071205710415
+        },
+        "packet_upper_tail_iqr_us": {
+          "n_runs": 180,
+          "median_run_max": 10.323393500000009,
+          "q1": 1.3224532499999917,
+          "q3": 10.768993500000022
+        }
+      },
+      "C3": {
+        "packet_p99_us": {
+          "n_runs": 180,
+          "median_run_max": 49.902651,
+          "q1": 47.080403,
+          "q3": 58.941958
+        },
+        "packet_max_us": {
+          "n_runs": 180,
+          "median_run_max": 58.649252,
+          "q1": 57.724899,
+          "q3": 65.4052875
+        },
+        "packet_latency_stddev_us": {
+          "n_runs": 180,
+          "median_run_max": 8.081420847447305,
+          "q1": 7.978821686477048,
+          "q3": 12.968223260157977
+        },
+        "packet_upper_tail_iqr_us": {
+          "n_runs": 180,
+          "median_run_max": 2.1485185000000016,
+          "q1": 0.023939625000000575,
+          "q3": 6.175309750000002
+        }
+      }
+    },
+    "brakes": {
+      "C0": {
+        "packet_p99_us": {
+          "n_runs": 240,
+          "median_run_max": 29.948,
+          "q1": 29.416,
+          "q3": 30.2
+        },
+        "packet_max_us": {
+          "n_runs": 240,
+          "median_run_max": 31.472862,
+          "q1": 31.431094,
+          "q3": 31.607530999999998
+        },
+        "packet_latency_stddev_us": {
+          "n_runs": 240,
+          "median_run_max": 9.826131158211528,
+          "q1": 8.776105737229255,
+          "q3": 10.176502780706628
+        },
+        "packet_upper_tail_iqr_us": {
+          "n_runs": 240,
+          "median_run_max": 2.433044500000003,
+          "q1": 1.3751285000000006,
+          "q3": 4.000000000000003
+        }
+      },
+      "C1": {
+        "packet_p99_us": {
+          "n_runs": 240,
+          "median_run_max": 29.948,
+          "q1": 29.416,
+          "q3": 30.2
+        },
+        "packet_max_us": {
+          "n_runs": 240,
+          "median_run_max": 31.471993,
+          "q1": 31.431094,
+          "q3": 31.607530999999998
+        },
+        "packet_latency_stddev_us": {
+          "n_runs": 240,
+          "median_run_max": 9.826131158211528,
+          "q1": 8.776459648255656,
+          "q3": 10.176502780706628
+        },
+        "packet_upper_tail_iqr_us": {
+          "n_runs": 240,
+          "median_run_max": 2.5600000000000023,
+          "q1": 1.4000000000000012,
+          "q3": 4.000000000000003
+        }
+      },
+      "C2": {
+        "packet_p99_us": {
+          "n_runs": 180,
+          "median_run_max": 24.811999999999998,
+          "q1": 19.212,
+          "q3": 28.332
+        },
+        "packet_max_us": {
+          "n_runs": 180,
+          "median_run_max": 31.371041,
+          "q1": 31.09192675,
+          "q3": 31.473696
+        },
+        "packet_latency_stddev_us": {
+          "n_runs": 180,
+          "median_run_max": 3.3019923188519664,
+          "q1": 2.3961945134067824,
+          "q3": 5.455499546462235
+        },
+        "packet_upper_tail_iqr_us": {
+          "n_runs": 180,
+          "median_run_max": 4.352,
+          "q1": 1.6000000000000014,
+          "q3": 6.400000000000002
+        }
+      },
+      "C3": {
+        "packet_p99_us": {
+          "n_runs": 180,
+          "median_run_max": 76.810185,
+          "q1": 76.758462,
+          "q3": 76.89256850000001
+        },
+        "packet_max_us": {
+          "n_runs": 180,
+          "median_run_max": 77.82013,
+          "q1": 77.799145,
+          "q3": 77.874706
+        },
+        "packet_latency_stddev_us": {
+          "n_runs": 180,
+          "median_run_max": 23.734189713586154,
+          "q1": 23.554014930371316,
+          "q3": 23.992126646854196
+        },
+        "packet_upper_tail_iqr_us": {
+          "n_runs": 180,
+          "median_run_max": 0.5012419999999906,
+          "q1": 0.4468114999999955,
+          "q3": 0.5223890000000182
+        }
+      }
+    }
+  },
+  "paired_C3_minus_baseline_group_deltas": {
+    "radars": {
+      "C0": {
+        "packet_p99_us": {
+          "n_pairs": 180,
+          "median_delta": 17.004403,
+          "C3_lower": 0,
+          "equal": 0,
+          "C3_higher": 180
+        },
+        "packet_max_us": {
+          "n_pairs": 180,
+          "median_delta": 28.157252,
+          "C3_lower": 0,
+          "equal": 0,
+          "C3_higher": 180
+        },
+        "packet_latency_stddev_us": {
+          "n_pairs": 180,
+          "median_delta": 3.066740583710472,
+          "C3_lower": 0,
+          "equal": 0,
+          "C3_higher": 180
+        },
+        "packet_upper_tail_iqr_us": {
+          "n_pairs": 180,
+          "median_delta": 2.1485185000000016,
+          "C3_lower": 0,
+          "equal": 24,
+          "C3_higher": 156
+        }
+      },
+      "C1": {
+        "packet_p99_us": {
+          "n_pairs": 180,
+          "median_delta": 20.498651,
+          "C3_lower": 0,
+          "equal": 0,
+          "C3_higher": 180
+        },
+        "packet_max_us": {
+          "n_pairs": 180,
+          "median_delta": 21.332359500000003,
+          "C3_lower": 0,
+          "equal": 0,
+          "C3_higher": 180
+        },
+        "packet_latency_stddev_us": {
+          "n_pairs": 180,
+          "median_delta": 4.155750611664481,
+          "C3_lower": 0,
+          "equal": 0,
+          "C3_higher": 180
+        },
+        "packet_upper_tail_iqr_us": {
+          "n_pairs": 180,
+          "median_delta": 1.0230669999999975,
+          "C3_lower": 77,
+          "equal": 0,
+          "C3_higher": 103
+        }
+      },
+      "C2": {
+        "packet_p99_us": {
+          "n_pairs": 180,
+          "median_delta": -74.5183565,
+          "C3_lower": 128,
+          "equal": 31,
+          "C3_higher": 21
+        },
+        "packet_max_us": {
+          "n_pairs": 180,
+          "median_delta": -74.79874000000001,
+          "C3_lower": 123,
+          "equal": 56,
+          "C3_higher": 1
+        },
+        "packet_latency_stddev_us": {
+          "n_pairs": 180,
+          "median_delta": -23.588939960947236,
+          "C3_lower": 143,
+          "equal": 4,
+          "C3_higher": 33
+        },
+        "packet_upper_tail_iqr_us": {
+          "n_pairs": 180,
+          "median_delta": -0.000999000000014405,
+          "C3_lower": 112,
+          "equal": 37,
+          "C3_higher": 31
+        }
+      }
+    },
+    "brakes": {
+      "C0": {
+        "packet_p99_us": {
+          "n_pairs": 180,
+          "median_delta": 46.966628,
+          "C3_lower": 10,
+          "equal": 0,
+          "C3_higher": 170
+        },
+        "packet_max_us": {
+          "n_pairs": 180,
+          "median_delta": 46.3735815,
+          "C3_lower": 12,
+          "equal": 0,
+          "C3_higher": 168
+        },
+        "packet_latency_stddev_us": {
+          "n_pairs": 180,
+          "median_delta": 14.121392082932035,
+          "C3_lower": 12,
+          "equal": 0,
+          "C3_higher": 168
+        },
+        "packet_upper_tail_iqr_us": {
+          "n_pairs": 180,
+          "median_delta": -2.6989309999999946,
+          "C3_lower": 180,
+          "equal": 0,
+          "C3_higher": 0
+        }
+      },
+      "C1": {
+        "packet_p99_us": {
+          "n_pairs": 180,
+          "median_delta": 46.966628,
+          "C3_lower": 10,
+          "equal": 0,
+          "C3_higher": 170
+        },
+        "packet_max_us": {
+          "n_pairs": 180,
+          "median_delta": 46.374100500000004,
+          "C3_lower": 12,
+          "equal": 0,
+          "C3_higher": 168
+        },
+        "packet_latency_stddev_us": {
+          "n_pairs": 180,
+          "median_delta": 14.121392082932035,
+          "C3_lower": 12,
+          "equal": 0,
+          "C3_higher": 168
+        },
+        "packet_upper_tail_iqr_us": {
+          "n_pairs": 180,
+          "median_delta": -2.6989309999999946,
+          "C3_lower": 180,
+          "equal": 0,
+          "C3_higher": 0
+        }
+      },
+      "C2": {
+        "packet_p99_us": {
+          "n_pairs": 180,
+          "median_delta": 51.98742,
+          "C3_lower": 8,
+          "equal": 0,
+          "C3_higher": 172
+        },
+        "packet_max_us": {
+          "n_pairs": 180,
+          "median_delta": 46.51289,
+          "C3_lower": 12,
+          "equal": 0,
+          "C3_higher": 168
+        },
+        "packet_latency_stddev_us": {
+          "n_pairs": 180,
+          "median_delta": 20.445890516085953,
+          "C3_lower": 6,
+          "equal": 0,
+          "C3_higher": 174
+        },
+        "packet_upper_tail_iqr_us": {
+          "n_pairs": 180,
+          "median_delta": -3.850930999999992,
+          "C3_lower": 180,
+          "equal": 0,
+          "C3_higher": 0
+        }
+      }
+    }
+  },
+  "interpretation_limits": [
+    "C2/C3 compare complete policies, not isolated TAS.",
+    "Latency SD and upper-tail IQR are orderless distribution-spread measures, not packet-to-packet IPDV.",
+    "Sampled synchronization passed; continuous compliance not verified.",
+    "C4 remains marked official_c4_validated=false."
+  ]
+}

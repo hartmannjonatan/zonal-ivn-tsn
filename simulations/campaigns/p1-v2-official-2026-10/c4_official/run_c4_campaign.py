@@ -54,6 +54,19 @@ PRELAUNCH_MEM_FLOOR_GIB = 6.0
 RUNTIME_MEM_FLOOR_GIB = 4.0
 MAX_JOBS = 1
 SIMULATION_SECONDS = 31.05
+# A developer pilot keeps an alternate copy of CatalogUdpApp.ned under
+# simulations/pilot/jitter_ipdv_screen/runtime/src.  Since the NED root below
+# is the simulations directory, OMNeT++ otherwise discovers that copy under
+# the wrong package hierarchy.  Exclude only this pilot package; official
+# model and INET NED roots remain unchanged.
+NED_PACKAGE_EXCLUSIONS = "zonal_ivn_tsn.simulations.pilot.jitter_ipdv_screen"
+# Explicit one-time continuation exception approved on 2026-12-07 after the
+# ordinary replacement had been consumed by an interrupted run and its retry
+# failed before network initialization due to the pilot NED tree. This grants
+# exactly one more technical attempt for this exact matrix position/snapshot.
+ADDITIONAL_TECHNICAL_RETRY = (
+    "C4_L2_A1_seed1007", "c4-d3-fee029e1ee116b48", 2
+)
 
 sys.path[:0] = [str(ROOT / "scripts/run"), str(ROOT / "tests/validation/traffic"), str(C4_DIR)]
 import validate_c0 as validator  # noqa: E402
@@ -282,6 +295,7 @@ def command_for(row: dict, dest: Path) -> list[str]:
     calendar_from_sim = calendar.relative_to(SIM)
     network_paths = ".:c4_official:../src:../tests:" + str(INET_ROOT / "src")
     command = [str(EXECUTABLE), "-u", "Cmdenv", "-n", network_paths,
+               "-x", NED_PACKAGE_EXCLUSIONS,
                "-f", "omnetpp.ini", "-f", "c4_official/C4_D3_absolute_profile.ini",
                "-f", str(CONFIG_INI.relative_to(SIM)), "-c", config,
                "-l", str(PLUGIN), "--cmdenv-express-mode=true", "--cmdenv-event-banners=false",
@@ -906,7 +920,12 @@ def main() -> None:
                         if (attempt.get("execution_id") == execution_id and
                                 attempt.get("snapshot_id") == manifest["snapshot_id"]):
                             prior_attempts += 1
-                require(prior_attempts <= 1,
+                approved_extra_retry = (
+                    execution_id == ADDITIONAL_TECHNICAL_RETRY[0] and
+                    manifest["snapshot_id"] == ADDITIONAL_TECHNICAL_RETRY[1] and
+                    prior_attempts == ADDITIONAL_TECHNICAL_RETRY[2]
+                )
+                require(prior_attempts <= 1 or approved_extra_retry,
                         f"{execution_id} already used its technical replacement under snapshot {manifest['snapshot_id']}; manual audit required")
                 archive_incomplete(dest, execution_id)
             try:

@@ -1,0 +1,51 @@
+{
+  "created_at": "2026-11-12",
+  "analysis_cutoff": "2026-10-27T16:43:14-03:00",
+  "source_metrics": "simulations/analysis/icit2027_editorial_synthesis_2026-10-27/execution_metrics.csv",
+  "source_metrics_sha256": "af145f10e63c6728165590cb25430e19cb5d6c3b8fa12c7ed15799bbfa5b84df",
+  "C4_cutoff_manifest": "simulations/analysis/icit2027_editorial_synthesis_2026-10-27/c4_cutoff.json",
+  "C4_cutoff_sha256": "f9e6f0283cd30b463aea8bd4ca2954dca4f5b7c9514f25ddef6a794f4e3e5021",
+  "included_historical_runs": {
+    "C0": 240,
+    "C1": 240,
+    "C3": 180,
+    "C4": 90
+  },
+  "paper_treatment_mapping": {
+    "C0": "C0",
+    "C1": "C1",
+    "C3": "C2",
+    "C4": "C3"
+  },
+  "run_unit": "one row of per-run distribution statistics; executions, not packets, are the comparison unit",
+  "latency_scope": "received packets whose CreationTimeTag falls in [1,31) s; histogram emitted by CatalogUdpApp only for this measured cohort",
+  "image_scope": "completed images whose availability time falls in [1,31) s; incomplete images are absent from completion-latency histogram and must be reported as misses separately",
+  "jitter_interpretation": "OMNeT++ histogram mean/stddev/min/max describe the per-run delay distribution, not order-dependent packet-to-packet IPDV; sample order was discarded when raw vectors were compacted",
+  "histogram_count_mismatches": 0,
+  "count_mismatch_examples": [],
+  "missing_scalar_files": [],
+  "outputs": {
+    "per_execution_latency_variability.csv": "9f13c26b945917b5a687371820f22aac1dac8a49b5f4afea772db90a2e97f4f8",
+    "latency_variability_summary.csv": "ae539af8e9b9a450dfe5e8c96a85f5bf64da3655a9bf36174e0b8eeb0b313e3e",
+    "paired_C2_C3_latency_variability.csv": "f568cf759b1c76ebb6b82b1c69fde689209365e65199752a742b3585f9453dc6"
+  },
+  "paired_C2_C3_rows": 4140,
+  "paired_C2_C3_calendar_mismatches": 0,
+  "regeneration_command": "python3 simulations/analysis/icit_latency_variability_audit_2026-11-12/extract_latency_histograms.py",
+  "script_sha256": "1346a81ac97b2eec78660c78e6cf470914386d59d35a2bc7de8e4b888ec17577",
+  "audit_sha256": "55a6bb937b65e245504f54b36dc7d941efd721e6efe922e8512f727042b6c0af",
+  "readme_sha256": "6754da20287e451b188a7b285de92750c226d946b5d1efd57e0c7c5e7f3515f9",
+  "pcap_inventory": {
+    "search_scope": "repository excluding .git and .venv",
+    "pcap_files_found": 0,
+    "recordPcap_setting_found": "simulations/tsn_validation/mc07_frame_preemption/mc07.ini (unrelated validation only)"
+  },
+  "later_unvalidated_raw_vector_note": {
+    "execution_id": "C4_L2_A1_seed1004",
+    "in_frozen_cutoff": false,
+    "ledger_row_present": false,
+    "checkpoint_label": "active at 100% when inspected; child PID absent",
+    "raw_vector_bytes": 7855428023,
+    "interpretation": "excluded; may permit separate packet-sequence analysis only after technical validation"
+  }
+}

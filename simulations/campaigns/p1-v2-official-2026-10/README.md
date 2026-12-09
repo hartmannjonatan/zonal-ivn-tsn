@@ -54,14 +54,14 @@ The wrapper skips matching valid C3 ledger rows and starts the canonical C4 runn
 
 ## Current checkpoint and safe resume
 
-At the read-only dashboard check on **2026-10-28 20:27 −03:00**, the local host had C0 and C3 complete, C4 at 90/180 valid results, no active simulator, and C4 checkpoint status `paused_technical_review` after `C4_L1_A0_seed1022` exited with an error. Do not resume from this state until the failed-run log and technical-attempt budget have been reviewed. Refresh the dashboard and checkpoint first:
+At the read-only dashboard check on **2026-12-09**, the local host had C0 complete (240/240), the calibrated-CBS C3 treatment complete (180/180), and C4 complete (180/180), with no active simulator. C1/C2 were not yet in this checkout's local ledger; the Machine B shard still needs to be transferred and merged. C4's completed matrix has `official_c4_validated=false`; completion does not imply that flag. L3 was rejected before simulation by the frozen service screen. Refresh the dashboard and C4 checkpoint before any operation:
 
 ```bash
 python3 simulations/campaigns/p1-v2-official-2026-10/campaign_status.py
 cat simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/checkpoint.json
 ```
 
-The C4 execution-order amendment prioritizes nine predeclared positions and then continues the full 180-position matrix. Because C3 is already complete on this host, after the technical pause is resolved, continue that amended order with:
+The C4 execution-order amendment prioritized nine predeclared positions and then continued the full 180-position matrix. It is already complete. Do not relaunch C4 to merge C1/C2. Only if a later audit identifies an incomplete C4 position and permits recovery, review the checkpoint, ledger, and technical-attempt history before using the same C4-specific wrapper and snapshot:
 
 ```bash
 python3 simulations/campaigns/p1-v2-official-2026-10/c4_official/run_c4_priority_campaign.py \

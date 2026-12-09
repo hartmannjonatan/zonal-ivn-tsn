@@ -1,0 +1,667 @@
+{
+  "created_local": "2026-11-12",
+  "source_cutoff": "2026-10-27T16:43:14-03:00",
+  "source_directory": "simulations/analysis/icit2027_publication_assets_2026-10-27",
+  "source_files": {
+    "simulations/analysis/icit2027_publication_assets_2026-10-27/fig2_critical_latency_runs.csv": {
+      "sha256": "766d50849784f0e584c9b9628b416c2b10892525a9aa4377a83b90315c8c0090",
+      "rows": 1620
+    },
+    "simulations/analysis/icit2027_publication_assets_2026-10-27/fig1_camera_runs.csv": {
+      "sha256": "faa993e1f166b5f4b504e33343339f39edaa494fbb992ace1df0056f5eaefde0",
+      "rows": 600
+    },
+    "simulations/analysis/icit2027_publication_assets_2026-10-27/analysis_manifest.json": {
+      "sha256": "734e083ffad10c05654d9805c6eb382021ac682a2cf0fb70eb973df9b9df3db9"
+    }
+  },
+  "article_to_historical_mapping": {
+    "C0": "C0",
+    "C1": "C1",
+    "C2": "C3",
+    "C3": "C4"
+  },
+  "metric_definition": "per-flow upper-tail excess = observed maximum latency - exact per-run nearest-rank p99; group metric = maximum flow-specific excess within an execution",
+  "interpretation_limit": "upper-tail concentration proxy, not packet-to-packet jitter, inter-arrival jitter, or deterministic guarantee; C2-C3 is a full-policy contrast",
+  "upper_tail_distribution_input_artifacts": [
+    {
+      "execution_id": "C0_L0_A0_seed1001",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1001/C0_L0_A0_seed1001/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "5c1e3905e80e4e7bcde6207b196dee717169b8c527c6c9021a25319cb23da2c8"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1002",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1002/C0_L0_A0_seed1002/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "efc9c22c0a3cdb43505490f0398ede8d62ce025247fbc12437c41d54255ea132"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1003",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1003/C0_L0_A0_seed1003/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "c6864d3d4a3f72feece72ba8b99c11371da6cdbe849beb0bd041d65520c382e7"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1004",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1004/C0_L0_A0_seed1004/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "b31132677cd0f057cf0b9025cbe5c0569e9f1f5112f539d7773b17f8087b674b"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1005",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1005/C0_L0_A0_seed1005/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "fee877d3e53cf5b501cc7bf9c51131ce9b61d40f92a99abf41991a689e0108f9"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1006",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1006/C0_L0_A0_seed1006/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "f3f7af1d8245856a0a65e0a8dab5277dadc5bc10b62899573e2191fba973181e"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1007",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1007/C0_L0_A0_seed1007/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "a14022f43dd81e33e30fe5a765658d6768bbe2a75df859a2b1a50e90dbeb28b9"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1008",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1008/C0_L0_A0_seed1008/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "50527db506029094d8d0cacfe1c5a4abeaf0cff3154c5df06e70e4e261f58cbd"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1009",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1009/C0_L0_A0_seed1009/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "d3a0e509e6395de15c80d2a37349a8d33b137bf52698ccd6042263530821ede6"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1010",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1010/C0_L0_A0_seed1010/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "55faca5a6feb8bea482545b82c1312f8bfdb4edff1edb541eb8ad36ab9aa50a4"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1011",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1011/C0_L0_A0_seed1011/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "f0ddd7785e8196d05cac55097c1d01c12087ebc4c488aa45533f47ebba3c9efc"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1012",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1012/C0_L0_A0_seed1012/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "1647380f3b764eebac447452ebac221620be137efcf4de1988a7735f01b143cf"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1013",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1013/C0_L0_A0_seed1013/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "dc0317c08b8c99ff7ce554fb3ab36ef38978c0c0f72dd33ee4e0d1b72bb2c19f"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1014",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1014/C0_L0_A0_seed1014/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "18aa382ff1315ec395f5dd576a9fdfe171bcbcb76a648be7de6e8fbde7aab34b"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1015",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1015/C0_L0_A0_seed1015/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "8007c1bfef4088e5061918e859b9d43e83051201687fe3b56b19afbd73115301"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1016",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1016/C0_L0_A0_seed1016/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "71b1f72f106424a553cef26934d818ce1959cc2319d69980aafbfa97cf0048df"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1017",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1017/C0_L0_A0_seed1017/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "f6a1528cebc36fb13f12bd0eb814f4904557cdd9472cc351257a587b82a1e15b"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1018",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1018/C0_L0_A0_seed1018/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "5de63df01e639e26a05975f34815c75de97fe762c70e26c321f979cd6a967507"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1019",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1019/C0_L0_A0_seed1019/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "cbb8c210e66e8b6dd4422f0f36259180b2d31e54750c0d7287c522cae452ce7d"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1020",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1020/C0_L0_A0_seed1020/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "f0fa0537f1580cc41dc9efb7f54696243ed98d6253a4eb46eea2dd35f8059bb7"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1021",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1021/C0_L0_A0_seed1021/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "84b7ef15148df093c968a5fe822a7e28e8dc7d852d3ae3463e9f7587fd9e4424"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1022",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1022/C0_L0_A0_seed1022/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "6f7d833336c40caacef7c753c0f69077966e252a84fa0f0f3bef7b429505701f"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1023",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1023/C0_L0_A0_seed1023/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "25d1ba9540048aa37ea14ccfa1e8564d6b06c122ea816c32bcb4098687113c38"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1024",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1024/C0_L0_A0_seed1024/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "c9fae0b5c01398929f17410e288f51898a7191f032afae9e858b871ac7919eda"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1025",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1025/C0_L0_A0_seed1025/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "98e0dc8d16ce63e92592b060929881593324b4192f2aaed8a7440eab4ac23975"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1026",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1026/C0_L0_A0_seed1026/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "08e173bf1061816ed40c5cc2f3dab261a238b279bcd3dc94c7b3c7d37c9c7af3"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1027",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1027/C0_L0_A0_seed1027/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "2f5f0c289da5197f9011503194f2362e3d27cfa62b3afab315dc2117ed96dbde"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1028",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1028/C0_L0_A0_seed1028/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "a8877651e5571813fa5793e62e4317cac839835000fd5f6914536171d30e3793"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1029",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1029/C0_L0_A0_seed1029/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "9984369992b79026e983e761b44f0307c686d560f1ef622ce732c018e65561b2"
+    },
+    {
+      "execution_id": "C0_L0_A0_seed1030",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C0/L0/A0/seed1030/C0_L0_A0_seed1030/Validate_C0_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "439e0726b9ea7923cd3f515fb0dc98be1c81f940f2396722a6f1c25cf8e66d7a"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1001",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1001/C1_L0_A0_seed1001/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "6b536d31bdec5359b840d7e096675fed48a7485e94f334de122cf0bed804b1c6"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1002",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1002/C1_L0_A0_seed1002/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "7b7a158609d99de0a8888d5778ec189ba5f9f38c9c7e97ddbc032343f0a2cd6f"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1003",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1003/C1_L0_A0_seed1003/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "0e71fddf74165e2ba4c8727d273fef877cc9dc2a6df7317cae69837bb9179eba"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1004",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1004/C1_L0_A0_seed1004/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "bf3815094efd23c02d9413409c07cc038d11be9aafdd6364b98a39ddd2d3e33c"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1005",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1005/C1_L0_A0_seed1005/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "b6a7c34d2c4bad5692a97a8846045c40126b0c4fdd1f4f26d7728f5525db02d0"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1006",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1006/C1_L0_A0_seed1006/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "d2d40608c5b5fa2c4218e88c37464d2b67d35d111fa52ec6a2037ada6d33dfbf"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1007",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1007/C1_L0_A0_seed1007/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "2a338143230f59aa0e959fb0088a77745e9b973397679411665bf58a0a0b0be3"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1008",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1008/C1_L0_A0_seed1008/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "adcc1d7c5ed2369de2042ae06587ef7fb5a8f8dd907d202ad501db66e25f1f3a"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1009",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1009/C1_L0_A0_seed1009/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "829a629b13f18672fcd0ab2d08d5e17aacb9fdcd53f82eb6a079cb2e73ff9ad7"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1010",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1010/C1_L0_A0_seed1010/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "8f3fa7b60cac86b28c8bd287fd8c1f68b104dc8899bf33fddf56f9b38251fa0f"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1011",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1011/C1_L0_A0_seed1011/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "cd1363d889da734ed9813b2078e144d092126d852cb5bd5fdcce7e0d60b97ed4"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1012",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1012/C1_L0_A0_seed1012/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "f09de4e3d4224967ea7726e9f1ddcdd4c6a829ce6ade1d17bd8b1445f8311609"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1013",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1013/C1_L0_A0_seed1013/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "810139a848bf94704eaa197a48d714b4ef2f6bf4b05d8b901ee01feab9049710"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1014",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1014/C1_L0_A0_seed1014/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "5cbbb47a2338aa30ffbb7d003c59a80e2b4607e2226d5428ea513a71431692b9"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1015",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1015/C1_L0_A0_seed1015/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "8590af70bb0ed7dff8cf6b7c3704293ee9697b4f27424447cd756b4a146a3b56"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1016",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1016/C1_L0_A0_seed1016/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "48b942df7df521d67d9b68520e021287cf2630abc51f9ba048c56f508f620c27"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1017",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1017/C1_L0_A0_seed1017/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "f89b3df12fa5c19d3a8ff37645868bdc65dbff33953feaef68fa33d8cfe34d47"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1018",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1018/C1_L0_A0_seed1018/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "3e52e33918250acef2ca4bcb44f0573239494209007a0244904ce3df90b24140"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1019",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1019/C1_L0_A0_seed1019/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "ae743308fe782e33ac69b965653428af43596c11de178545934e2065a5a9414f"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1020",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1020/C1_L0_A0_seed1020/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "f344fef07d1c7e21f6b302aeb5902ff07d7de3ef8d84adb408ee68f8691d247d"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1021",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1021/C1_L0_A0_seed1021/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "4a7aa292977c7ca456a62dfa38a53c6cec68c07c75bbd58d8004810b3e890b65"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1022",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1022/C1_L0_A0_seed1022/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "5731a8633db11fe6482a7b2977fef631678281f53817db576ef2a36447724d45"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1023",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1023/C1_L0_A0_seed1023/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "218915e121cbb37b8f1bfd252c65b235c04261c4945cbd1c98f80ee581963f1e"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1024",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1024/C1_L0_A0_seed1024/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "c1e43c4d8ecb101018f44cc8eed5c36afc4cc1b5d4bcfe7fbf036aaf3d5752f2"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1025",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1025/C1_L0_A0_seed1025/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "fa7482fa7146364e8277b3ca8dc49e579e448ccec049ae2c05e4625047159437"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1026",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1026/C1_L0_A0_seed1026/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "753f0d0b94d073e6494ca717c37cec0f9ed1f759d9b400e0e94a78cc2bd750eb"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1027",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1027/C1_L0_A0_seed1027/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "f34727b58c4e70bd552eb366afb3a3d417d33ac46d534902110be0dbaac23eba"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1028",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1028/C1_L0_A0_seed1028/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "77b0649bd2a87a7e57ff60e852564e095642c35520590c4f9a784078aaaac287"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1029",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1029/C1_L0_A0_seed1029/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "92d8e1e915b19dea08fed1ed85300081b09e34a5b022bc35e87bbe1067cd1b9a"
+    },
+    {
+      "execution_id": "C1_L0_A0_seed1030",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C1/L0/A0/seed1030/C1_L0_A0_seed1030/Validate_C1_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "59b64fc6ab42fb57a410c65f7e65786c2934bc14972e9987265d6b64dc5b6a5a"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1001",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1001/C3_L0_A0_seed1001/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "9595223d4a46524daf0b6b6ef53cdd222becd4d521cd1035c3f401a52c160554"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1002",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1002/C3_L0_A0_seed1002/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "0351c5abcaafcc048dbafb022687f5218c07e655115bdb412d64bd9aec7d7eaf"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1003",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1003/C3_L0_A0_seed1003/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "8cec8c0160976efdca99fc7822ac44c4cc9e94ed43077d6f037f61df144a74a8"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1004",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1004/C3_L0_A0_seed1004/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "7d1dd0c4d6e9f082028fcb1074f6146970f165da9a2c8f763077b4f9fa34d2f7"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1005",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1005/C3_L0_A0_seed1005/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "c3086475497bee4cb2123d6ed436e2cc8356c833c8f9b2ad00376c4f01c0a4b0"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1006",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1006/C3_L0_A0_seed1006/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "8f7ed2afec83f64ec51cf2b211f99b0665188ec0ba6812bb43d6bab025415f34"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1007",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1007/C3_L0_A0_seed1007/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "d94f1c5acffdbea17c436c8bcd719e479da73c6ea51560503336ef495d9c598c"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1008",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1008/C3_L0_A0_seed1008/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "49538623bb791d633efc839e98abf2e972f74b682dd4d65a6f182124e5ccbe96"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1009",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1009/C3_L0_A0_seed1009/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "342de0cb1e33bd60199e7e8df2c6a442fdce430e547c025753ab121e2e040993"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1010",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1010/C3_L0_A0_seed1010/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "9e70762f95f39cfdf013f7b46968a566d127308731d487870b9837cf10c477dd"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1011",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1011/C3_L0_A0_seed1011/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "5d9532daccbd067c6ac16ba5bcdb022dfef3e25354616c04426a5b4a4789b972"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1012",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1012/C3_L0_A0_seed1012/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "db4e2f8389b5c7d2b01adb6856dce4207d5c635cc72f903f20f91d1e73c18b8b"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1013",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1013/C3_L0_A0_seed1013/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "f220c91e7dab2111d010e56b589b06d4cdeee708214af14c370f4a1634c371b9"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1014",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1014/C3_L0_A0_seed1014/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "a113088fb72cd07ff08265ae4b50b2e67c4a1244ab7d4f76c77832c0d3df1650"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1015",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1015/C3_L0_A0_seed1015/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "da69dbcbf0706863ded4a11021de8dc78820f5891d9b1ebfd5ab0c73850308d4"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1016",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1016/C3_L0_A0_seed1016/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "d4a95f4253c3bb118d9e58fb7391da6aebac78cd5c7fbba48f80d301a2c77b34"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1017",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1017/C3_L0_A0_seed1017/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "48ea76a33460bcc8d81a64f751cd539fb371b2e6dcd84ec0858a89d966ce2468"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1018",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1018/C3_L0_A0_seed1018/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "d62df002076509878018774c2d8406eafa30d08ddf0cc48ac79454a7db4e6721"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1019",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1019/C3_L0_A0_seed1019/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "ebd2ded19dd7307482769dce4b6aeb041beef56db5534b41fd1c5e16ec121e21"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1020",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1020/C3_L0_A0_seed1020/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "a3550a2d01d9c4302c9f3be5f5214c6fd5b87a9e14a61430a591f60cce26577b"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1021",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1021/C3_L0_A0_seed1021/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "1b20794f53b1dee536a8581326bd855eff6d0bf83aeff5e0ba86ea2667b10500"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1022",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1022/C3_L0_A0_seed1022/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "f95e826f3cc9173ac3e7b0df3c6d682920139328e94f60ec70d774a4a557cc12"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1023",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1023/C3_L0_A0_seed1023/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "c710a61b07f613da9dae7a1d4ccca96110c958318c942bdcd81480e9e7b5b456"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1024",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1024/C3_L0_A0_seed1024/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "a07054dfe4e9f58ce4af7c9932f8260615698a7336d510cf4b69f75a538ee1e2"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1025",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1025/C3_L0_A0_seed1025/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "43b5dc0011ed767803da1f84df038ad0bef6e279db5b6659af725e6ee9bc5bdd"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1026",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1026/C3_L0_A0_seed1026/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "9d3a19eadc8b4f638ca592a4260b103e32b29b65ac331deda6432282659d3ba1"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1027",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1027/C3_L0_A0_seed1027/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "5f442f2a45c551551366ece42969d56f983dade08aa3f3e482d674ce979333af"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1028",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1028/C3_L0_A0_seed1028/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "44b236bf7cf6bc950f5d8ee302582c511c30b8c9957d3bb2c4cbea0101c43596"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1029",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1029/C3_L0_A0_seed1029/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "13862a5da303fe18fd0cd0df5b78c0eb96c1903b72a42a8f16cbfa44cbb59f95"
+    },
+    {
+      "execution_id": "C3_L0_A0_seed1030",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/results/final/C3/L0/A0/seed1030/C3_L0_A0_seed1030/Validate_C2_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "550df7067065eab3bf7fde4e5bb5d6ce771504854ca94727edf783ccad0dc3a6"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1001",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1001/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "fe95a82cb53eb52367b83e6d1a7f16ed7fad3c27e48a6921729f20e8d4ba52c0"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1002",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1002/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "9f5cb8aa31b21e50d5cd6580e0aa168b1d323212f8ad1c886688f26afaa7807e"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1003",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1003/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "524c93721121750f8f90cc069f271bd4c13a8fe8c6d3ce3c40ef019457795de3"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1004",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1004/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "963933c6a495a7f13a21f169e40c982bb8c46a269bc4094b9a06ac798bf562cd"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1005",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1005/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "97bad522221025cb26b769aae9a31b756855295c785348ce897dfcd74f0dac1d"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1006",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1006/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "ad205ffd17c114ca85d41fd83cdb77cf61725cf6010b9c98e49578c5abb2fedf"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1007",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1007/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "0f3a4534f5b01777640768e76532710f602068a781da1cb744753adda1fde286"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1008",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1008/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "90e2b598a8fa4fce927a0d1f0177f08f1e8bd5c5aac8cf9c1f23adda392ed6f4"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1009",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1009/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "b04b8321ec170b81be0afc5ab5ee037349792e44b39c1fa3ae35957f3df576e2"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1010",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1010/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "d1c035928c88d5902ef788957e5803c0aea5e0f28e3236852800262e24059ef6"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1011",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1011/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "86f90694bb07232adc77d4fb4cfb8301a6404da2db0ffbe414126b757f2f7601"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1012",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1012/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "c5cfe923c8caa37f5fee8d75bdd1ef1378bea6c0417b5fc0423c0692a937a764"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1013",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1013/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "a130f5d6590d44eb8a961afdd7c01ebbd124809a9f3e44cbf630dfb656f6b713"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1014",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1014/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "a71323f1bc8e39ba2c8bdbd4383983adecd36f7b07bf0747aee77d8031fa6b17"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1015",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1015/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "579e978f8f65a5505f2e712965786ff6189aca49d795f315f009c6f2951ac1e8"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1016",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1016/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "d0b80966b13d76e473c08126de1819426727459618f996f536afc47ced61f22d"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1017",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1017/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "43dc9681f081dd6ab084e5797a66f62c9e473e265400938454ed6b626e4d9a38"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1018",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1018/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "ecaff0979256436ade4db5c546b5908cded479778e4ce7ad3a8696dae0e47358"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1019",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1019/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "a96dafdf3d31bd099cce454527192046b75c2b6dd6fe9ccf89b90d6051b7e766"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1020",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1020/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "cbc8b47a9ef97ff7850436e83ad0a0a80770da94e3ad6fddecdec9a04f03f7cb"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1021",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1021/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "dc31df0ce37d33529930d82af585e3db069ff823abcaf3e153017dd247d4e192"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1022",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1022/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "4366482c4f12925ba9e14a494dffa1925a7e8279af50e6043917a878798a41e4"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1023",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1023/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "179a4e370bd717f9737672d308958f05b11e095c403a7ab4ac516edd9461f0ef"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1024",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1024/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "3d3cc189f189b8b3a52a86f6ba75fdfcf4e0880342e6e20f958fee4338fb9077"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1025",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1025/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "83c5ffa7478fe3f73bb3d1c6d6fc5638791cc299a058729f8e7b69c38fe4be95"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1026",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1026/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "d5b8e9c53d1f93bdb9c726897756629ccc79f48ff992da4d1014b344abed9b04"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1027",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1027/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "95b9471eccb832cff37acd91568777737d44f15762a40c9b71e482fbdd81677b"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1028",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1028/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "6a7df2cffe00f4e5ac53930aa4fa6c97c4d8f0514bd1edb1dd2f33eb09d2fa83"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1029",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1029/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "2657fbd370666a154a3b59d92abc4dc9c6958218532d5803d6fcddb6e89daa53"
+    },
+    {
+      "execution_id": "C4_L0_A0_seed1030",
+      "path": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/runs/C4_L0_A0_seed1030/Validate_C4_L0_A0-0/latency_upper_tails.json.gz",
+      "sha256": "c61d88518e8a0a2b1bfc34c5ebab7256c783f8cadcd8e31b6ed762042b1caf37"
+    }
+  ],
+  "upper_tail_distribution_method": "for the frozen L0/A0 runs, compute per-run IQR of the retained largest 1% packet latency samples for F06-F10; cross-check the first retained tail value against the exact published p99 and the last against the published maximum",
+  "outputs": [
+    "packet_flow_tail_metrics.csv",
+    "critical_group_run_metrics.csv",
+    "critical_group_summary.csv",
+    "camera_image_tail_metrics.csv",
+    "paired_tail_metrics_C3_minus_C2.csv",
+    "upper_tail_distribution_runs.csv",
+    "upper_tail_distribution_summary.csv",
+    "fig_upper_tail_excess.pdf",
+    "fig_upper_tail_excess.svg",
+    "fig_upper_tail_excess.png",
+    "fig_latency_tail_concentration.pdf",
+    "fig_latency_tail_concentration.svg",
+    "fig_latency_tail_concentration.png",
+    "fig_upper_one_percent_iqr.pdf",
+    "fig_upper_one_percent_iqr.svg",
+    "fig_upper_one_percent_iqr.png"
+  ],
+  "generator_sha256": "e46f1b6cd1981f298ed5478282c690ec3df80f28d514efd80b978efc7e86e718",
+  "output_sha256": {
+    "packet_flow_tail_metrics.csv": "e86cb12abb916f04b5bab43b5abfba5877d2b08f88e2eca91d003587ac2c9dec",
+    "critical_group_run_metrics.csv": "2f6687c3c12dfd1ef351a0e19728f800129465e7e645f807f269f3ba90a2f49d",
+    "critical_group_summary.csv": "d90d93bc18fbe1c88380aadaf307791b82006438f0e0cd4439e21197e3111f6c",
+    "camera_image_tail_metrics.csv": "3e48071ba99e446baa7e44c087c5ab0cb9169b2480f04ab17e72d409888fdeeb",
+    "paired_tail_metrics_C3_minus_C2.csv": "3acda1eca0e77852ac01bb4d4b6e6d9f3b386648ccfba4274cf0ca62caddd0fe",
+    "upper_tail_distribution_runs.csv": "b70b788139f570f616d17babda95bd9c4284bf4a8c997c41fc26bd061ff81787",
+    "upper_tail_distribution_summary.csv": "24cbbae0b6e3e8246be91be313133e4a27df1501481396da8775bb6edf23f6dd",
+    "fig_upper_tail_excess.pdf": "b695b032dfa90e5c7c4ee8e9433175a8ee8b6b3ef78c35804a0723d2a0070e22",
+    "fig_upper_tail_excess.svg": "5b1013a5b0ceab5ce7541c51a566bd429ff9cb189691d5a55c6aa9ea4caa96c6",
+    "fig_upper_tail_excess.png": "7e716bbda43ec2b8f3751d2978fd7a050de37c42409c36fe0b3dbf0f78a3e046",
+    "fig_latency_tail_concentration.pdf": "a81a6b9593ce35594b56fd22d3e83fc40f8f767e4c9f9db7f75e89ac735f7ea2",
+    "fig_latency_tail_concentration.svg": "51e7e2ecf860b757d63bebedb06c80d6a0045dd23b2b16a554d0181d5cf899a8",
+    "fig_latency_tail_concentration.png": "27e0a02286558861f4df6b630225ab3758ba76ced0b11c1126fb9f06361f58fa",
+    "fig_upper_one_percent_iqr.pdf": "832368bc48d4701c6c48c4f81b756ae472d1edb886206fb2d38fa1c566fe8b77",
+    "fig_upper_one_percent_iqr.svg": "703978729e5d9bb08ab4d3c9b001c346d0a4a531e700ac50bf5fc6307b89d3ea",
+    "fig_upper_one_percent_iqr.png": "f4e42fc5bbc80c09ddc0dedc271d3875c1ec00db0a3bcbee291007838839c4d1"
+  },
+  "regeneration_command": "MPLCONFIGDIR=/tmp/mpl-icit-jitter /home/jonatan/omnetpp/.venv/bin/python3 simulations/analysis/icit_temporal_predictability_2026-11-12/generate_predictability.py"
+}

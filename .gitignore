@@ -4,6 +4,11 @@
 
 out/
 **/out/
+/build/
+simulations/pilot/jitter_ipdv_screen/results_ipdv*/
+simulations/pilot/jitter_l2a1_determinism/runtime/build/
+simulations/pilot/jitter_ipdv_screen/runtime/src/zonal-ivn-tsn
+simulations/pilot/jitter_l2a1_determinism/runtime/src/zonal-ivn-tsn
 
 bin/
 **/bin/

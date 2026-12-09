@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Continue the frozen C4 matrix with two audited nonfunctional hash exceptions.
+"""Continue the frozen C4 matrix with audited nonfunctional hash exceptions.
 
-The frozen snapshot includes the C4 README and the C0-C3 runner in its source
-manifest. Those two files changed after the freeze, but neither change affects
-the C4 simulation path. This wrapper accepts only the reviewed exact byte
-hashes recorded in continuation_amendments/2026-11-02-nonfunctional-hash-exception.md.
+The frozen snapshot includes the C4 README, C0-C3 runner, and C4 runner in its
+source manifest. The reviewed changes are limited to documentation, C0-C3
+runner bookkeeping, excluding the jitter pilot's duplicate NED package from
+C4 discovery, and one user-authorized technical retry for a single execution.
+This wrapper accepts only exact reviewed byte hashes
+recorded in the continuation amendments.
 Every other frozen input and external dependency remains verified by the
-unchanged C4 runner. The campaign manifest, snapshot ID, treatment, matrix,
+runner's stock snapshot verifier. The campaign manifest, snapshot ID, treatment, matrix,
 ledger, and checkpoint are not rewritten.
 """
 from __future__ import annotations
@@ -26,13 +28,21 @@ import run_c4_priority_campaign as priority  # noqa: E402
 
 SNAPSHOT_ID = "c4-d3-fee029e1ee116b48"
 EXCEPTIONS = {
+    "simulations/README.md": {
+        "pinned": "1ecaaa99646beb24bb3dbe2df993ccb4d527c64779e6bfa21dd526735bfeabcb",
+        "reviewed_current": "841c3c7c88c6132b64d1be5cbe73165f797fd4bd51016a2bce1feadecc8a157e",
+    },
     "simulations/campaigns/p1-v2-official-2026-10/c4_official/README.md": {
         "pinned": "d3d544454ff0f1f29c6f40794cd3fb28ebaeb69d7e998d4623f788fbf682f1bb",
-        "reviewed_current": "2cdc7aa1094fdbcb33b8015d2dff7cb3d9c231a4defd2cca5f7d867e33682b59",
+        "reviewed_current": "79a696e8bd7e5d000464505d7b882677faace492d822a4b7bab5c39430b17eb1",
     },
     "simulations/campaigns/p1-v2-official-2026-10/run_campaign.py": {
         "pinned": "e7c8244fab437b0e15b23905176afda0ed03970f9c8090c04bedd6684da3ab56",
         "reviewed_current": "5f5e11e2e8cac0024afacda50bef1d058ccf928ccc9877a549ae532864d81a2d",
+    },
+    "simulations/campaigns/p1-v2-official-2026-10/c4_official/run_c4_campaign.py": {
+        "pinned": "899a272e9ff75df8580626cf8044e7ea2d04b22488bb664217c6a679fca9d11b",
+        "reviewed_current": "02b7c04a76683c51eda2dde2343f94c5bb83723064f7632da967eb0cef8ecce8",
     },
 }
 
@@ -73,7 +83,7 @@ def install_narrow_hash_exception() -> None:
         return original_sha256(path)
 
     # The frozen manifest hashes and digest remain the source of truth. This
-    # adapter masks only the two exact, rechecked paths above while the stock
+    # adapter masks only the exact, rechecked paths above while the stock
     # verifier validates every other input and runtime dependency normally.
     runner.sha256 = snapshot_sha256
     verified = runner.verify_snapshot()
@@ -98,7 +108,7 @@ def main() -> None:
             parser.error("--preflight-only does not accept --resume")
         if args.jobs != 1:
             parser.error("C4 is serialized; --jobs must be 1")
-        print("Applied reviewed nonfunctional hash exception for exactly two paths.", flush=True)
+        print(f"Applied reviewed exact-hash exceptions for {len(EXCEPTIONS)} paths.", flush=True)
         print(json.dumps(runner.preflight(), indent=2), flush=True)
         return
 

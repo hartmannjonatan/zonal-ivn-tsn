@@ -1,0 +1,49 @@
+{
+  "cutoff_local": "2026-12-09 09:13:00 -03:00; C4 checkpoint snapshot c4-d3-fee029e1ee116b48",
+  "C4_checkpoint": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/checkpoint.json",
+  "C4_checkpoint_sha256": "3526851be5bbe8c0fed06c4969bb438422bcf8a9b2755158ff32bc4700ac7da6",
+  "C4_ledger": "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/ledger.jsonl",
+  "C4_ledger_sha256": "71e99857249ab1db2ce201a10e9615988ca4f5acf2c4a76c0eba03a196d99a08",
+  "C4_completed_valid": 180,
+  "C4_viable": 180,
+  "C4_cells": {
+    "L0/A0": 30,
+    "L0/A1": 30,
+    "L1/A0": 30,
+    "L1/A1": 30,
+    "L2/A0": 30,
+    "L2/A1": 30
+  },
+  "C4_l3": "rejected in service admissibility triage; no C4 L3 simulation",
+  "article_to_historical": {
+    "C0": "C0",
+    "C1": "C1",
+    "C2": "C3 (calibrated CBS)",
+    "C3": "C4 (joint CBS/TAS)"
+  },
+  "comparison_scope": "C2 versus C3 compares complete policies, not isolated TAS effect.",
+  "pairing": "All 180 C4 calendar signatures match the corresponding C0, C1, and historical C3 (article C2) signatures.",
+  "variability_metric": "Within-run standard deviation of per-packet end-to-end latency from INET scalar histograms and IQR of retained slowest 1% per-run latency samples. Both describe latency-distribution spread; packet sequence order was not retained, so neither is successive-packet IPDV/jitter.",
+  "sync": "Sampled synchronization recorded; continuous compliance not verified.",
+  "sources": {
+    "simulations/analysis/icit2027_editorial_synthesis_2026-10-27/execution_metrics.csv": "af145f10e63c6728165590cb25430e19cb5d6c3b8fa12c7ed15799bbfa5b84df",
+    "simulations/analysis/icit_latency_variability_audit_2026-11-12/per_execution_latency_variability.csv": "9f13c26b945917b5a687371820f22aac1dac8a49b5f4afea772db90a2e97f4f8",
+    "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/ledger.jsonl": "71e99857249ab1db2ce201a10e9615988ca4f5acf2c4a76c0eba03a196d99a08",
+    "simulations/campaigns/p1-v2-official-2026-10/c4_official/results/C4/checkpoint.json": "3526851be5bbe8c0fed06c4969bb438422bcf8a9b2755158ff32bc4700ac7da6"
+  },
+  "calendar_signature_mismatches": 0,
+  "C2_histogram_count_mismatches": 0,
+  "C4_SCA_report_sample_count_mismatches": 0,
+  "outputs": {
+    "cell_acceptance.csv": "9d92f01a43945c3c6523c964b03b225fa2120d3e611d6301a34e1e8cdb6e693f",
+    "critical_group_summary.csv": "f8d97a3aedd72b8a97ca72a40ba061458767d824221058d997fbdb3c69ab1cd6",
+    "per_execution_flow_metrics.csv": "42188f9dce7b510c710d7a0da8d3cd2a084e836f67b50659d2e8224f19e172f3",
+    "paired_delta_summary.csv": "2f58e0f0f83ede68b0dc25879f260780606fc2d1439ecb01d161acce9ab31318",
+    "cell_flow_summary.csv": "aec1287eb4b9f11f267fee625f097ce6e2bca1814973c29e6b42b9f0a87f29a5",
+    "paired_C3_vs_C2_by_flow.csv": "e709f603f1d2422e91f6885499772735ad411799a26584fe1ccd478f4c8562b6",
+    "critical_group_per_run.csv": "04f18c30975ae25c6bc13fce3e56a3211c0ed2e03a75cfff4206106f214f8eec",
+    "paired_critical_group_deltas.csv": "eba94c5bb213565d594e055b6910699f16ee2601990e53b0edf291e9a2dcc66f",
+    "summary.json": "a079c7378c2e2559607e7a240cc65eb3a76957216719380321108b43656fd5bf"
+  },
+  "analysis_script_sha256": "231f541c9591fc37a48858fe21ae0f688933b66e316eb4b433140e852590ee49"
+}
